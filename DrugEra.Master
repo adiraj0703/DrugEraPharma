@@ -1,0 +1,87 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="DrugEra.master.cs" Inherits="DrugEraPharma.DrugEra" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <title>Drug Era Pharma</title>
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+     <link href="https://fonts.googleapis.com/css?family=Rubik:400,700|Crimson+Text:400,400i" rel="stylesheet">
+  <link rel="stylesheet" href="fonts/icomoon/style.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/magnific-popup.css">
+  <link rel="stylesheet" href="css/jquery-ui.css">
+  <link rel="stylesheet" href="css/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/owl.theme.default.min.css">
+  <link rel="stylesheet" href="css/aos.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <form id="form1" runat="server">
+        <div class="site-wrap">
+
+            <!-- Navbar (Responsive) -->
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <div class="container-fluid">
+                    <a class="navbar-brand d-flex align-items-center" href="Home.aspx">
+                        <img src="images/logo.jpg" alt="Drug Era Logo" width="60" height="60" class="me-2">
+                        <span><h2>Drug Era Pharma</h2></span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link active" href="Home.aspx">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="Login.aspx">Login</a></li>
+                            <li class="nav-item"><a class="nav-link" href="Product.aspx">Products</a></li>
+                            <li class="nav-item"><a class="nav-link" href="Cart.aspx">Cart</a></li>
+                            <li class="nav-item"><a class="nav-link" href="About.aspx">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="Contact.aspx">Contact</a></li>
+                            <li class="nav-item"><asp:LinkButton ID="lnkLogout" runat="server" CssClass="nav-link text-danger" OnClick="lnkLogout_Click">
+
+        Logout
+
+    </asp:LinkButton>
+
+</li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Content Placeholder -->
+            <div class="container mt-4">
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+            </div>
+
+        </div>
+    </form>
+
+    <!-- Footer -->
+    <footer class="bg-light text-center py-3 mt-5">
+        <p class="mb-0">Copyright &copy;
+            <script>document.write(new Date().getFullYear());</script> All rights reserved.
+        </p>
+          <a href="AdminLogin.aspx"
+        style="font-size:10px;
+        color:gray;
+        text-decoration:none;">
+
+        admin
+
+    </a>
+
+    </footer>
+
+</body>
+</html>
